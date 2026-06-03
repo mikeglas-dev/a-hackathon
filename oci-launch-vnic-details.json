@@ -1,0 +1,9 @@
+{
+  "hostnameLabel": "demo",
+  "nsgIds": [
+    "ocid1.networksecuritygroup.oc1.iad.aaaaaaaa6kmrkpvlcx3gpzc4f2blfdspejgsthwantyqjvtbvctgj6gaztcq"
+  ],
+  "subnetId": "ocid1.subnet.oc1.iad.aaaaaaaagojw63625yrsaflq6tujcd2pf552i5hjguguwh5r3oyjar4q7sfa",
+  "displayName": "media-oracle-vnic",
+  "assignPublicIp": true
+}

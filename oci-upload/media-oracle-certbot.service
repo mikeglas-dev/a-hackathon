@@ -1,0 +1,8 @@
+[Unit]
+Description=Try to enable Let's Encrypt SSL for media-oracle demo
+After=network-online.target nginx.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/enable-media-oracle-ssl

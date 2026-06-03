@@ -1,0 +1,22 @@
+[2026-06-03T01:52:03.771Z] [INFO] MCP Server initialized.
+[2026-06-03T01:52:03.777Z] [INFO] Server is running. Waiting for messages from stdin.
+[2026-06-03T01:52:03.796Z] [DEBUG] Received raw message: {"jsonrpc":"2.0","id":0,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{"elicitation":{}},"clientInfo":{"name":"codex-mcp-client","title":"Codex","version":"0.136.0-alpha.2"}}}
+[2026-06-03T01:52:03.797Z] [INFO] Handling initialize with params: {"protocolVersion":"2025-06-18","capabilities":{"elicitation":{}},"clientInfo":{"name":"codex-mcp-client","title":"Codex","version":"0.136.0-alpha.2"}}
+[2026-06-03T01:52:03.798Z] [INFO] Sent response for ID 0: {"protocolVersion":"2024-11-05","capabilities":{"resources":{"subscribe":false,"listChanged":false}},"serverInfo":{"name":"Node.js MCP Resource Server","version":"1.0.0"}}
+[2026-06-03T01:52:03.799Z] [DEBUG] Received raw message: {"jsonrpc":"2.0","method":"notifications/initialized"}
+[2026-06-03T01:52:03.799Z] [WARN] No handler found for method: notifications/initialized
+[2026-06-03T01:52:03.799Z] [ERROR] Sent error for ID undefined: Method not found: notifications/initialized (code: -32601)
+[2026-06-03T01:52:03.799Z] [DEBUG] Received raw message: {"jsonrpc":"2.0","id":1,"method":"tools/list","params":{"_meta":{"progressToken":0}}}
+[2026-06-03T01:52:03.799Z] [WARN] No handler found for method: tools/list
+[2026-06-03T01:52:03.799Z] [ERROR] Sent error for ID 1: Method not found: tools/list (code: -32601)
+[2026-06-03T01:52:06.453Z] [INFO] MCP Server initialized.
+[2026-06-03T01:52:06.457Z] [INFO] Server is running. Waiting for messages from stdin.
+[2026-06-03T01:52:06.468Z] [DEBUG] Received raw message: {"jsonrpc":"2.0","id":0,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{"elicitation":{}},"clientInfo":{"name":"codex-mcp-client","title":"Codex","version":"0.136.0-alpha.2"}}}
+[2026-06-03T01:52:06.468Z] [INFO] Handling initialize with params: {"protocolVersion":"2025-06-18","capabilities":{"elicitation":{}},"clientInfo":{"name":"codex-mcp-client","title":"Codex","version":"0.136.0-alpha.2"}}
+[2026-06-03T01:52:06.468Z] [INFO] Sent response for ID 0: {"protocolVersion":"2024-11-05","capabilities":{"resources":{"subscribe":false,"listChanged":false}},"serverInfo":{"name":"Node.js MCP Resource Server","version":"1.0.0"}}
+[2026-06-03T01:52:06.469Z] [DEBUG] Received raw message: {"jsonrpc":"2.0","method":"notifications/initialized"}
+[2026-06-03T01:52:06.469Z] [WARN] No handler found for method: notifications/initialized
+[2026-06-03T01:52:06.469Z] [ERROR] Sent error for ID undefined: Method not found: notifications/initialized (code: -32601)
+[2026-06-03T01:52:06.469Z] [DEBUG] Received raw message: {"jsonrpc":"2.0","id":1,"method":"tools/list","params":{"_meta":{"progressToken":0}}}
+[2026-06-03T01:52:06.469Z] [WARN] No handler found for method: tools/list
+[2026-06-03T01:52:06.469Z] [ERROR] Sent error for ID 1: Method not found: tools/list (code: -32601)

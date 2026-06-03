@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Demo Builder for OCI Sellers</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Oracle field demo workflow</p>
+        <h1>AI Demo Builder for OCI Sellers</h1>
+      </div>
+      <div class="topbar-meta">
+        <span>Customer scenario: Paramount / Pluto TV</span>
+        <span>Demo mode: Hybrid simulation</span>
+      </div>
+    </header>
+
+    <main class="workspace" aria-live="polite">
+      <section class="panel config-panel" aria-labelledby="config-title">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Seller setup</p>
+            <h2 id="config-title">Customer Proof Inputs</h2>
+          </div>
+          <span class="status-pill">Ready</span>
+        </div>
+
+        <form id="scenarioForm" class="scenario-form">
+          <label>
+            Customer
+            <select id="customer" name="customer">
+              <option value="Paramount / Pluto TV">Paramount / Pluto TV</option>
+            </select>
+          </label>
+
+          <label>
+            Role helped
+            <select id="role" name="role">
+              <option value="Content Operations">Content Operations</option>
+              <option value="Programming Strategy">Programming Strategy</option>
+              <option value="Media Operations">Media Operations</option>
+            </select>
+          </label>
+
+          <label>
+            Business goal
+            <select id="goal" name="goal">
+              <option value="Create a new themed FAST channel">Create a new themed FAST channel</option>
+              <option value="Refresh an existing FAST lineup">Refresh an existing FAST lineup</option>
+              <option value="Package archive content for a new theme">Package archive content for a new theme</option>
+            </select>
+          </label>
+
+          <label>
+            Channel theme
+            <select id="theme" name="theme">
+              <option value="Classic Sitcom Comfort TV">Classic Sitcom Comfort TV</option>
+              <option value="Saturday Family Laughs">Saturday Family Laughs</option>
+              <option value="Workplace Comedy Unwind">Workplace Comedy Unwind</option>
+            </select>
+          </label>
+
+          <fieldset>
+            <legend>Constraints</legend>
+            <label class="check-row">
+              <input type="checkbox" name="constraints" value="family-friendly" checked>
+              family-friendly
+            </label>
+            <label class="check-row">
+              <input type="checkbox" name="constraints" value="US rights" checked>
+              US rights
+            </label>
+            <label class="check-row">
+              <input type="checkbox" name="constraints" value="ad-safe" checked>
+              ad-safe
+            </label>
+            <label class="check-row">
+              <input type="checkbox" name="constraints" value="30-minute episodes" checked>
+              30-minute episodes
+            </label>
+            <label class="check-row">
+              <input type="checkbox" name="constraints" value="background viewing" checked>
+              background viewing
+            </label>
+          </fieldset>
+
+          <label>
+            Proof focus
+            <select id="proofFocus" name="proofFocus">
+              <option value="Show faster channel packaging using OCI AI">Show faster channel packaging using OCI AI</option>
+              <option value="Show catalog reasoning and rejected-title transparency">Show catalog reasoning and rejected-title transparency</option>
+              <option value="Show repeatable OCI media AI architecture">Show repeatable OCI media AI architecture</option>
+            </select>
+          </label>
+
+          <div class="button-row">
+            <button type="submit" id="generateBtn" class="primary-button">Generate Channel Proof Pack</button>
+            <button type="button" id="resetBtn" class="secondary-button">Reset</button>
+          </div>
+        </form>
+
+        <div class="evidence-box">
+          <h3>Rubric Fit</h3>
+          <dl>
+            <div>
+              <dt>Problem</dt>
+              <dd>Customer-specific OCI AI proof takes manual prep.</dd>
+            </div>
+            <div>
+              <dt>User</dt>
+              <dd>Oracle field engineer preparing a media customer demo.</dd>
+            </div>
+            <div>
+              <dt>Proof</dt>
+              <dd>Messy catalog becomes a channel proof pack.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="panel catalog-panel" aria-labelledby="catalog-title">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Fictional Pluto-style data</p>
+            <h2 id="catalog-title">Messy Sitcom Catalog</h2>
+          </div>
+          <div id="catalogStats" class="stat-strip"></div>
+        </div>
+
+        <div class="catalog-summary" id="catalogSummary"></div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Raw asset</th>
+                <th>Runtime</th>
+                <th>Rights</th>
+                <th>Signal</th>
+                <th>Fit</th>
+              </tr>
+            </thead>
+            <tbody id="catalogTable"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel output-panel" aria-labelledby="output-title">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Generated seller artifact</p>
+            <h2 id="output-title">Channel Proof Pack</h2>
+          </div>
+          <div class="output-actions">
+            <button type="button" id="copyBtn" class="icon-button" disabled title="Copy proof summary">Copy</button>
+            <button type="button" id="exportBtn" class="icon-button" disabled title="Download proof pack JSON">Export</button>
+          </div>
+        </div>
+
+        <div id="emptyState" class="empty-state">
+          <p class="empty-title">Proof pack pending</p>
+          <p>No customer proof artifact yet.</p>
+        </div>
+
+        <div id="pipeline" class="pipeline hidden" aria-label="OCI pipeline trace"></div>
+        <div id="proofPack" class="proof-pack hidden"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Fictional catalog data. Simulated OCI pipeline. Designed for hackathon demo verification.</span>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

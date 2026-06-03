@@ -1,0 +1,345 @@
+{
+  "catalogName": "Classic Sitcom Comfort TV - Fictional Demo Catalog",
+  "customerScenario": "Paramount / Pluto TV content operations",
+  "demoPurpose": "Show how an OCI AI proof pack can turn messy sitcom catalog metadata into a themed FAST channel lineup with accepted and rejected reasoning.",
+  "theme": "Classic Sitcom Comfort TV",
+  "constraints": {
+    "rightsRegion": "US",
+    "allowedRatings": ["TV-G", "TV-PG"],
+    "targetRuntimeMinutes": "20-32",
+    "mustBeAdSafe": true,
+    "desiredTone": ["cozy", "family", "workplace", "neighborly", "low-stakes", "background viewing"],
+    "avoidTone": ["crime", "edgy", "dark", "serialized drama", "high-conflict", "adult themes"]
+  },
+  "items": [
+    {
+      "assetId": "PTV-SIT-001",
+      "rawTitle": "Hendersons S2E04 - Garage Sale Sat.",
+      "normalizedSeries": "The Hendersons",
+      "episodeTitle": "Garage Sale Saturday",
+      "season": 2,
+      "episode": 4,
+      "rawDescription": "Family sitcom. Dad sells wrong box at sale. Missing tag data from old ingest.",
+      "transcriptSnippet": "MARTY: If anyone asks, the antique lamp was always supposed to be a birdbath. JUNE: Marty, that was my mother's anniversary gift.",
+      "rating": "TV-G",
+      "runtimeMinutes": 24,
+      "rights": {
+        "region": "US",
+        "status": "cleared",
+        "note": "US FAST window cleared through 2028."
+      },
+      "toneTags": ["family", "cozy", "neighborly", "low-stakes", "background viewing"],
+      "adSafety": "safe",
+      "metadataQuality": "messy",
+      "lineupFit": {
+        "status": "strong_fit",
+        "fitScore": 95,
+        "programmingBlock": "Saturday Morning Easy Laughs",
+        "reason": "Clean family rating, US rights, 24-minute runtime, and a low-stakes household mix-up make this an ideal comfort sitcom anchor.",
+        "cleanupNeeded": ["Normalize title", "Add episode title", "Add theme tags"]
+      }
+    },
+    {
+      "assetId": "PTV-SIT-002",
+      "rawTitle": "Front Porch Friends: Pilot",
+      "normalizedSeries": "Front Porch Friends",
+      "episodeTitle": "The Welcome Mat",
+      "season": 1,
+      "episode": 1,
+      "rawDescription": "Small-town neighbors meet new family. Warm, broad appeal.",
+      "transcriptSnippet": "LENA: Around here, the porch light means company is welcome. RAY: Then why did Mrs. Bell bring three casseroles and a ladder?",
+      "rating": "TV-G",
+      "runtimeMinutes": 26,
+      "rights": {
+        "region": "US",
+        "status": "cleared",
+        "note": "Domestic streaming and FAST rights available."
+      },
+      "toneTags": ["cozy", "neighborly", "family", "classic", "soft humor"],
+      "adSafety": "safe",
+      "metadataQuality": "good",
+      "lineupFit": {
+        "status": "strong_fit",
+        "fitScore": 93,
+        "programmingBlock": "Weekday Lunch Comfort",
+        "reason": "The neighborly setup, gentle humor, and clean rights profile match the channel promise almost exactly.",
+        "cleanupNeeded": ["Add audience affinity tags"]
+      }
+    },
+    {
+      "assetId": "PTV-SIT-003",
+      "rawTitle": "The Lunchroom - ep 17 - Chili Day???",
+      "normalizedSeries": "The Lunchroom",
+      "episodeTitle": "Chili Day",
+      "season": 1,
+      "episode": 17,
+      "rawDescription": "Workplace comedy in school cafeteria. Description field duplicated from another asset in source system.",
+      "transcriptSnippet": "DORIS: The recipe says one pinch of pepper. MARV: A cafeteria pinch or a normal pinch? DORIS: Today, we find out.",
+      "rating": "TV-PG",
+      "runtimeMinutes": 22,
+      "rights": {
+        "region": "US",
+        "status": "cleared",
+        "note": "US digital rights cleared; no music exceptions."
+      },
+      "toneTags": ["workplace", "low-stakes", "food", "ensemble", "background viewing"],
+      "adSafety": "safe",
+      "metadataQuality": "poor",
+      "lineupFit": {
+        "status": "strong_fit",
+        "fitScore": 88,
+        "programmingBlock": "After-Work Unwind",
+        "reason": "A simple workplace mishap with safe humor and a short runtime fits comfort viewing, despite messy source metadata.",
+        "cleanupNeeded": ["Fix duplicated description", "Normalize episode number", "Add workplace comedy tag"]
+      }
+    },
+    {
+      "assetId": "PTV-SIT-004",
+      "rawTitle": "Apt 5B Neighbors 110",
+      "normalizedSeries": "Apartment 5B",
+      "episodeTitle": "The Noisy Radiator",
+      "season": 1,
+      "episode": 10,
+      "rawDescription": "Urban apartment friends. Cozy but slightly sarcastic. Old metadata says 'drama' incorrectly.",
+      "transcriptSnippet": "NINA: The radiator only whistles when I have company. OWEN: Good. It is the only one here with social skills.",
+      "rating": "TV-PG",
+      "runtimeMinutes": 25,
+      "rights": {
+        "region": "US",
+        "status": "cleared",
+        "note": "US rights cleared; Canada excluded."
+      },
+      "toneTags": ["apartment", "friends", "sarcastic", "cozy", "ensemble"],
+      "adSafety": "safe",
+      "metadataQuality": "messy",
+      "lineupFit": {
+        "status": "conditional_fit",
+        "fitScore": 76,
+        "programmingBlock": "Late Afternoon City Comfort",
+        "reason": "The ensemble apartment setting works, but the sarcastic tone is slightly sharper than the channel's softest programming blocks.",
+        "cleanupNeeded": ["Correct genre from drama to sitcom", "Add US-only rights note", "Place outside family primetime block"]
+      }
+    },
+    {
+      "assetId": "PTV-SIT-005",
+      "rawTitle": "Sunnyvale Hardware s03e08 final_FINAL",
+      "normalizedSeries": "Sunnyvale Hardware",
+      "episodeTitle": "Paint Mixer Monday",
+      "season": 3,
+      "episode": 8,
+      "rawDescription": "Hardware store staff accidentally repaint town parade signs.",
+      "transcriptSnippet": "EDDIE: The good news is the mayor loves blue. The bad news is the parade theme was apples.",
+      "rating": "TV-G",
+      "runtimeMinutes": 23,
+      "rights": {
+        "region": "US",
+        "status": "cleared",
+        "note": "FAST rights cleared; sponsor logos blurred in master."
+      },
+      "toneTags": ["workplace", "small-town", "cozy", "low-stakes", "visual gag"],
+      "adSafety": "safe",
+      "metadataQuality": "messy",
+      "lineupFit": {
+        "status": "strong_fit",
+        "fitScore": 91,
+        "programmingBlock": "Afternoon Errand Comedy",
+        "reason": "A small-town workplace mistake, clean rating, and strong background-viewing tone make this a reliable channel fit.",
+        "cleanupNeeded": ["Clean source filename", "Add normalized title casing"]
+      }
+    },
+    {
+      "assetId": "PTV-SIT-006",
+      "rawTitle": "Aunt Jo Boarding House - 02 - Room for One More",
+      "normalizedSeries": "Aunt Jo's Boarding House",
+      "episodeTitle": "Room for One More",
+      "season": 1,
+      "episode": 2,
+      "rawDescription": "Retired teacher runs a boarding house. Guest mix-up; gentle humor.",
+      "transcriptSnippet": "AUNT JO: I have one rule in this house: label your muffins. LENNY: That explains the tiny name tag on breakfast.",
+      "rating": "TV-G",
+      "runtimeMinutes": 28,
+      "rights": {
+        "region": "US/CA",
+        "status": "cleared",
+        "note": "US and Canada cleared; metadata system does not list promo rights."
+      },
+      "toneTags": ["family", "cozy", "multi-generational", "gentle", "background viewing"],
+      "adSafety": "needs_review",
+      "metadataQuality": "medium",
+      "lineupFit": {
+        "status": "conditional_fit",
+        "fitScore": 78,
+        "programmingBlock": "Sunday Evening Comfort",
+        "reason": "The tone is excellent, but promo usage needs confirmation before placing it in a seller proof pack as fully cleared.",
+        "cleanupNeeded": ["Confirm promo rights", "Mark US availability clearly", "Review ad-safety flag"]
+      }
+    },
+    {
+      "assetId": "PTV-SIT-007",
+      "rawTitle": "The Barlow Bunch 3x11",
+      "normalizedSeries": "The Barlow Bunch",
+      "episodeTitle": "The Talent Show Trophy",
+      "season": 3,
+      "episode": 11,
+      "rawDescription": "Blended family enters school talent show. Rights field says old window.",
+      "transcriptSnippet": "TESS: We cannot all play triangle in the same song. BEN: That is exactly what people said before jazz.",
+      "rating": "TV-G",
+      "runtimeMinutes": 24,
+      "rights": {
+        "region": "US",
+        "status": "expired",
+        "note": "FAST rights expired on 2025-12-31; renewal unknown."
+      },
+      "toneTags": ["family", "school", "cozy", "classic", "low-stakes"],
+      "adSafety": "safe",
+      "metadataQuality": "medium",
+      "lineupFit": {
+        "status": "rejected",
+        "fitScore": 42,
+        "programmingBlock": null,
+        "reason": "The content fit is strong, but expired FAST rights make it unsuitable for the channel proof pack.",
+        "cleanupNeeded": ["Escalate rights renewal", "Exclude from generated lineup"]
+      }
+    },
+    {
+      "assetId": "PTV-SIT-008",
+      "rawTitle": "City Beat Detectives - Laugh Cut",
+      "normalizedSeries": "City Beat Detectives",
+      "episodeTitle": "The Missing Ledger",
+      "season": 2,
+      "episode": 6,
+      "rawDescription": "Crime comedy? Might be half-hour. Has laugh track on some scenes.",
+      "transcriptSnippet": "DETECTIVE ROAN: Nobody leaves until I find the ledger. CLERK: Does that include the birthday clown in interrogation?",
+      "rating": "TV-PG",
+      "runtimeMinutes": 31,
+      "rights": {
+        "region": "US",
+        "status": "cleared",
+        "note": "US rights cleared."
+      },
+      "toneTags": ["crime", "detective", "sarcastic", "case-of-the-week", "not-cozy"],
+      "adSafety": "safe",
+      "metadataQuality": "poor",
+      "lineupFit": {
+        "status": "rejected",
+        "fitScore": 38,
+        "programmingBlock": null,
+        "reason": "Despite the half-hour format, the crime premise and sharper tone do not match Classic Sitcom Comfort TV.",
+        "cleanupNeeded": ["Route to crime-comedy or mystery channel candidate list"]
+      }
+    },
+    {
+      "assetId": "PTV-SIT-009",
+      "rawTitle": "Office After Hours E09",
+      "normalizedSeries": "Office After Hours",
+      "episodeTitle": "The Printer Pact",
+      "season": 1,
+      "episode": 9,
+      "rawDescription": "Office workers stay late to fix printer before board visit. Some mild sarcasm.",
+      "transcriptSnippet": "MAYA: The printer says it has a personal boundary. GREG: Then it fits right in with management.",
+      "rating": "TV-PG",
+      "runtimeMinutes": 27,
+      "rights": {
+        "region": "US",
+        "status": "cleared",
+        "note": "Digital and FAST rights cleared."
+      },
+      "toneTags": ["workplace", "sarcastic", "ensemble", "low-stakes", "background viewing"],
+      "adSafety": "safe",
+      "metadataQuality": "good",
+      "lineupFit": {
+        "status": "conditional_fit",
+        "fitScore": 73,
+        "programmingBlock": "After-Work Unwind",
+        "reason": "The workplace setup works for adults, but the sarcasm makes it a better fit for late afternoon than family-safe evening blocks.",
+        "cleanupNeeded": ["Add block placement guidance", "Avoid positioning as all-ages anchor"]
+      }
+    },
+    {
+      "assetId": "PTV-SIT-010",
+      "rawTitle": "Weekend Workshop / birdhouse ep",
+      "normalizedSeries": "Weekend Workshop",
+      "episodeTitle": "The Crooked Birdhouse",
+      "season": 2,
+      "episode": 3,
+      "rawDescription": "DIY family sitcom. Runtime may include extra sponsor segment.",
+      "transcriptSnippet": "CARLA: The birdhouse leans left. POP: Then we built it for a bird with strong opinions.",
+      "rating": "TV-G",
+      "runtimeMinutes": 38,
+      "rights": {
+        "region": "US",
+        "status": "cleared",
+        "note": "US rights cleared; sponsor segment can be removed."
+      },
+      "toneTags": ["family", "DIY", "cozy", "gentle", "background viewing"],
+      "adSafety": "needs_review",
+      "metadataQuality": "messy",
+      "lineupFit": {
+        "status": "rejected",
+        "fitScore": 55,
+        "programmingBlock": null,
+        "reason": "The tone is right, but the 38-minute runtime and sponsor-segment review make it a poor fit for the first proof-pack lineup.",
+        "cleanupNeeded": ["Create 24-minute cutdown", "Review sponsor segment", "Reconsider for weekend special block"]
+      }
+    },
+    {
+      "assetId": "PTV-SIT-011",
+      "rawTitle": "Midnight Laugh Track - S1 - The Roast",
+      "normalizedSeries": "Midnight Laugh Track",
+      "episodeTitle": "The Roast",
+      "season": 1,
+      "episode": 5,
+      "rawDescription": "Standup-sitcom hybrid. Late-night jokes. Not sure rating is final.",
+      "transcriptSnippet": "HOST: At this office, HR does not file complaints. HR writes them as birthday cards.",
+      "rating": "TV-14",
+      "runtimeMinutes": 29,
+      "rights": {
+        "region": "US",
+        "status": "cleared",
+        "note": "US rights cleared for late-night comedy block."
+      },
+      "toneTags": ["edgy", "adult", "workplace", "late-night", "sarcastic"],
+      "adSafety": "not_safe",
+      "metadataQuality": "medium",
+      "lineupFit": {
+        "status": "rejected",
+        "fitScore": 18,
+        "programmingBlock": null,
+        "reason": "TV-14 rating, adult tone, and not-safe ad flag violate the family-friendly comfort channel constraints.",
+        "cleanupNeeded": ["Exclude from comfort channel", "Route to adult late-night comedy scenario"]
+      }
+    },
+    {
+      "assetId": "PTV-SIT-012",
+      "rawTitle": "Mabel's Mailroom E22 FINAL",
+      "normalizedSeries": "Mabel's Mailroom",
+      "episodeTitle": "The Package Mix-Up",
+      "season": 2,
+      "episode": 22,
+      "rawDescription": "Mailroom comedy. Office workers trade packages by mistake.",
+      "transcriptSnippet": "MABEL: If the box says fragile, we whisper near it. TONY: I have been whispering at the copier for years.",
+      "rating": "TV-G",
+      "runtimeMinutes": 21,
+      "rights": {
+        "region": "US",
+        "status": "cleared",
+        "note": "US FAST rights cleared."
+      },
+      "toneTags": ["workplace", "gentle", "cozy", "low-stakes", "classic"],
+      "adSafety": "safe",
+      "metadataQuality": "medium",
+      "lineupFit": {
+        "status": "strong_fit",
+        "fitScore": 89,
+        "programmingBlock": "Weekday Lunch Comfort",
+        "reason": "Short runtime, gentle workplace humor, clean rating, and US rights make this an easy channel fit.",
+        "cleanupNeeded": ["Remove FINAL from title", "Add normalized workplace tag"]
+      }
+    }
+  ],
+  "summaryCounts": {
+    "strong_fit": 5,
+    "conditional_fit": 3,
+    "rejected": 4
+  }
+}

@@ -1,0 +1,15 @@
+server {
+    listen 80 default_server;
+    listen [::]:80 default_server;
+    server_name media-oracle.duckdns.org _;
+
+    root /var/www/media-oracle;
+    index index.html;
+
+    access_log /var/log/nginx/media-oracle.access.log;
+    error_log /var/log/nginx/media-oracle.error.log;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}

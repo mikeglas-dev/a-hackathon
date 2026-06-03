@@ -1,0 +1,10 @@
+[Unit]
+Description=Retry media-oracle Let's Encrypt setup until DNS points here
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

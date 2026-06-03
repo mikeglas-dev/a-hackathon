@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+DOMAIN="media-oracle.duckdns.org"
+LOG="/var/log/media-oracle-certbot.log"
+
+exec >> "$LOG" 2>&1
+echo "[$(date -Is)] Checking SSL readiness for $DOMAIN"
+
+if [ -f "/etc/letsencrypt/live/$DOMAIN/fullchain.pem" ]; then
+  echo "Certificate already exists."
+  systemctl disable --now media-oracle-certbot.timer || true
+  exit 0
+fi
+
+resolved_ip="$(getent ahostsv4 "$DOMAIN" | awk '{print $1; exit}')"
+public_ip="$(curl -fsS https://api.ipify.org || true)"
+
+if [ -z "$resolved_ip" ] || [ -z "$public_ip" ] || [ "$resolved_ip" != "$public_ip" ]; then
+  echo "DNS is not ready. resolved=$resolved_ip public=$public_ip"
+  exit 0
+fi
+
+certbot --nginx \
+  --domain "$DOMAIN" \
+  --non-interactive \
+  --agree-tos \
+  --redirect \
+  --register-unsafely-without-email
+
+systemctl reload nginx
+systemctl disable --now media-oracle-certbot.timer || true
+echo "SSL enabled for $DOMAIN"
